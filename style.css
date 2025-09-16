@@ -1,0 +1,84 @@
+label{
+    display: block;
+    margin: 20px 
+    
+}
+
+body {
+ background-image: url(c:/Users/IT/Downloads/360_F_691051962_GFhQPOAXABmf7l706q89b2PFh6FnB1kI.jpg);
+    background-size: cover;
+}
+form {
+    background-color: rgba(255, 255, 255, 0.8);
+    padding: 20px;
+    border-radius: 10px;
+    width: 300px;
+    margin: auto;   
+    margin-top: 100px;
+   
+    
+}   
+label.male,
+label.female {
+    display: inline-block;
+    margin-right: 20px;
+    
+    
+}
+h4 {
+    margin-bottom: 0;
+}
+h2 {
+    text-align: center;
+}
+input.submit {
+    
+  background-color: blue;
+  border-color: blue;
+  border-radius: 7px;
+  width: 70px;
+  height: 25px;
+  color: white;
+    
+}
+input[type="text"],
+input[type="password"] {
+   border-radius: 5px;
+   height: 20px;
+   padding-left: 10px;
+   padding-right: 20px;
+  
+  
+}
+    
+
+
+/* Container styling */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1rem;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Label */
+.form-group label {
+  margin-bottom: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #444;
+}
+input[type="date"] {
+    border: 2px solid #888;
+    border-radius: 5px;
+    padding: 5px 10px;
+    font-size: 16px;
+    background-color: #f9f9f9;
+    box-shadow: 1px 1px 4px #ccc;
+    color: #333;
+    margin-top: 10px;
+    width: 250px;
+    margin-right: 20px;
+
+}
+/* Date input field */

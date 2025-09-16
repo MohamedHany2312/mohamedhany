@@ -1,0 +1,63 @@
+h1{
+    text-align: center;
+   font: 2em sans-serif;
+}
+div{
+    display: inline-block;
+    padding: 20px;
+    
+}
+
+    
+    
+
+h2{
+    margin-left: 10px;
+}
+.city-card {
+    width: 250px; /* or any width you prefer */
+    margin: 20px auto;
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    background: grey;
+    text-align: center;
+    margin-left: 10px;
+    
+}
+
+.city-card img {
+    width: 250px;
+    height: auto;
+    border-radius: 8px;
+    height: 180px;
+    
+}
+img:hover {
+    transform: scale(1.02);
+    transition: transform 0.3s ease;
+}
+div:hover {
+    box-shadow: 0 5px 8px rgba(0, 0, 0, 0.2);
+    transition: box-shadow 0.3s ease;
+     transform: scale(1.02);
+    transition: transform 0.3s ease;
+}
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #2193b0, #6dd5ed); /* teal to sky blue */
+    text-align: center;
+    color: #fff; /* makes text readable on colorful background */
+}
+h1::first-letter {
+    color: red;
+    font-size: 140%;
+    font-weight: bold;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-shadow: 5px 2px 4px rgba(0, 0, 0, 0.3);
+    
+
+    
+}

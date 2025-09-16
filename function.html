@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="style.css">
+   
+</head>
+<body>
+
+    <form action="cards.html" method="get">
+        <h2>Sign in</h2>
+        <label>
+            Username <input type="text" id="username" required placeholder="Username">
+        </label>
+        <label>
+            Password <input type="password" id="password" required placeholder="Password">
+        </label>
+        <div class="form-group">
+            <label for="dob">Select Date</label>
+            <input type="date" id="dob" name="dob">
+        </div>
+        <h4>choose your gender</h4>
+        <label class="male">
+            <input type="radio" name="gender" value="Male"> Male
+        </label>
+        <label class="female">
+            <input type="radio" name="gender" value="Female"> Female
+        </label>
+        <label>
+            <input type="checkbox" required> I accept terms and conditions
+        </label>
+        <input type="submit" class="submit">
+    </form>
+</body>
+</html>
